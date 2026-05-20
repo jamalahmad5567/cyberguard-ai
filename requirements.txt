@@ -1,0 +1,7 @@
+customtkinter
+groq
+google-generativeai
+fpdf2
+matplotlib
+psutil
+pytest
